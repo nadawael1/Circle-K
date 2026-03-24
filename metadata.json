@@ -1,0 +1,5 @@
+{
+  "name": "Circle K - Modern Convenience",
+  "description": "A high-converting, modern, and scalable website prototype for Circle K, focusing on store visits and app downloads.",
+  "requestFramePermissions": ["geolocation"]
+}
